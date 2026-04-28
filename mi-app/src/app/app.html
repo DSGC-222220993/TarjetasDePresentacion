@@ -1,0 +1,48 @@
+<header>
+  <img src="/imagenes/monster-high-logo.png" alt="Monster High" class="header-logo">
+</header>
+
+<div class="main-container">
+  <app-tarjeta
+    *ngFor="let personaje of personajes"
+    [nombre]="personaje.nombre"
+    [edad]="personaje.edad"
+    [especie]="personaje.especie"
+    [imagenUrl]="personaje.imagenUrl">
+  </app-tarjeta>
+</div>
+
+<button class="add-button" (click)="openModal()">
+  <img src="/imagenes/btn_editar.png" alt="Agregar personaje">
+</button>
+
+<div class="modal-backdrop" *ngIf="showModal">
+  <div class="modal">
+    <h2>Agregar personaje</h2>
+
+    <label>
+      Nombre
+      <input type="text" [(ngModel)]="nuevoNombre" placeholder="Nombre del personaje">
+    </label>
+
+    <label>
+      Edad
+      <input type="number" [(ngModel)]="nuevaEdad" placeholder="Edad" min="0">
+    </label>
+
+    <label>
+      Especie
+      <input type="text" [(ngModel)]="nuevaEspecie" placeholder="Especie">
+    </label>
+
+    <label>
+      Imagen (URL)
+      <input type="text" [(ngModel)]="nuevaImagenUrl" placeholder="https://...">
+    </label>
+
+    <div class="modal-buttons">
+      <button class="btn-save" [disabled]="!nuevoNombre.trim() || !nuevaEspecie.trim() || !nuevaImagenUrl.trim() || nuevaEdad === null || nuevaEdad === undefined" (click)="guardarPersonaje()">Guardar</button>
+      <button class="btn-cancel" (click)="closeModal()">Volver</button>
+    </div>
+  </div>
+</div>

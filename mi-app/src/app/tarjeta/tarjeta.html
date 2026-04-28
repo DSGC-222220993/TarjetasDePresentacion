@@ -1,0 +1,24 @@
+<div class="card">
+  <div class="card-header">
+    <div class="image-box">
+      <img [src]="imagenUrl" [alt]="'Foto de ' + nombre" class="card-image">
+    </div>
+  </div>
+  
+  <div class="card-body">
+    <h3 class="nombre">{{ nombre | uppercase }}</h3>
+    <p class="info">{{ especie }} · {{ edad }} años</p>
+    
+    <div class="actions">
+      <div class="action-item">
+        <button class="btn-like" (click)="darLike()">👍</button>
+        <span class="counter">{{ likes }}</span>
+      </div>
+
+      <div class="action-item">
+        <button class="btn-dislike" (click)="darDislike()">👎</button>
+        <span class="counter">{{ dislikes }}</span>
+      </div>
+    </div>
+  </div>
+</div>

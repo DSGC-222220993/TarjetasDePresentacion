@@ -1,0 +1,134 @@
+/* src/app/app.css */
+/* src/app/app.css */
+.main-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 40px;
+  padding: 40px;
+  background-color: transparent; /* Importante para ver el fondo del body */
+}
+@media (min-width: 1200px) {
+  .main-container {
+    grid-template-columns: repeat(4, 1fr); /* 4 columnas exactas en pantallas grandes */
+  }
+}
+
+.add-button {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  width: 68px;
+  height: 68px;
+  border: none;
+  border-radius: 50%;
+  background: radial-gradient(circle, #ff007f, #8b00ff);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.35);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 20;
+}
+
+.add-button img {
+  width: 36px;
+  height: 36px;
+}
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  z-index: 30;
+}
+
+.modal {
+  width: min(560px, 100%);
+  max-height: 90vh;
+  overflow-y: auto;
+  background: #12001f;
+  border: 3px solid #ff007f;
+  padding: 28px;
+  box-shadow: 0 0 40px rgba(255, 0, 127, 0.35);
+  box-sizing: border-box;
+}
+
+.modal h2 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #ff88d4;
+  font-size: 1.8rem;
+  word-break: break-word;
+  overflow-wrap: break-word;
+}
+
+.modal label {
+  display: block;
+  margin-bottom: 16px;
+  color: #f5f5f5;
+  font-weight: 600;
+  word-break: break-word;
+}
+
+.modal input {
+  width: 100%;
+  padding: 10px 12px;
+  margin-top: 8px;
+  background: #1a0026;
+  color: #fff;
+  border: 2px solid #8b00ff;
+  border-radius: 6px;
+  box-sizing: border-box;
+  font-size: 14px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.modal input::placeholder {
+  color: #888;
+  font-size: 12px;
+}
+
+.modal-buttons {
+  display: flex;
+  gap: 16px;
+  justify-content: flex-end;
+  margin-top: 24px;
+}
+
+.btn-save,
+.btn-cancel {
+  padding: 12px 20px;
+  border: 2px solid transparent;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-save {
+  background: #ff007f;
+  color: white;
+  border-color: #ff5cca;
+}
+
+.btn-save:disabled {
+  background: #8b8b8b;
+  border-color: #666;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.btn-cancel {
+  background: #1a0026;
+  color: #fff;
+  border-color: #8b00ff;
+}
+
+.btn-save:hover:not(:disabled),
+.btn-cancel:hover {
+  filter: brightness(1.05);
+}

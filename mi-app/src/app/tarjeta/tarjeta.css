@@ -1,0 +1,96 @@
+/* src/app/tarjeta/tarjeta.css */
+.card {
+  border: 4px solid #ff007f; /* Rosa Fuerte */
+  background-color: #1a0026; /* Morado muy oscuro/Negro */
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 0px; /* Estilo más anguloso */
+  transition: transform 0.3s ease;
+  box-shadow: 5px 5px 0px #8b00ff; /* Sombra sólida morada (estilo comic) */
+}
+
+.card:hover {
+  transform: translate(-5px, -5px);
+  box-shadow: 10px 10px 0px #ff007f; /* Cambia a rosa al pasar el mouse */
+}
+
+.image-container {
+  width: 100%;
+  height: 250px;
+  border-bottom: 4px solid #ff007f;
+  background-color: #000;
+  overflow: hidden;
+}
+
+.card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.nombre {
+  font-family: 'Permanent Marker', cursive;
+  color: #ff007f; /* Rosa */
+  text-shadow: 2px 2px #000;
+  font-size: 1.5rem;
+  margin: 0;
+}
+
+.info {
+  margin: 0;
+  line-height: 1.4;
+  color: #f4f4f4;
+}
+
+.actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.action-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.counter {
+  min-width: 24px;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* Botones con colores específicos */
+.btn-like {
+  background-color: #ff007f; /* Rosa */
+  color: white;
+  border: 2px solid #000;
+}
+
+.btn-dislike {
+  background-color: #8b00ff; /* Morado */
+  color: white;
+  border: 2px solid #000;
+}
+
+button {
+  cursor: pointer;
+  padding: 5px 15px;
+  font-weight: bold;
+  border-radius: 0px;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
