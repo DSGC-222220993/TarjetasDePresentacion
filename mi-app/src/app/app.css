@@ -1,15 +1,13 @@
-/* src/app/app.css */
-/* src/app/app.css */
 .main-container {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
   gap: 40px;
   padding: 40px;
-  background-color: transparent; /* Importante para ver el fondo del body */
+  background-color: transparent;
 }
 @media (min-width: 1200px) {
   .main-container {
-    grid-template-columns: repeat(4, 1fr); /* 4 columnas exactas en pantallas grandes */
+    grid-template-columns: repeat(4, 1fr);
   }
 }
 

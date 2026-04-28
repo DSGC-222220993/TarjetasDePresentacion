@@ -1,10 +1,8 @@
-/* src/styles.css */
 body {
   margin: 0;
   padding: 0;
-  /* Fondo negro con un degradado radial morado muy sutil */
   background: radial-gradient(circle, #2c003e 0%, #000000 100%);
-  background-attachment: fixed; /* Para que el fondo no se mueva al hacer scroll */
+  background-attachment: fixed;
   font-family: 'Poppins', sans-serif;
   color: white;
 }
@@ -15,12 +13,12 @@ header {
   align-items: center;
   padding: 20px;
   background-color: #000000;
-  border-bottom: 4px solid #ff007f; /* Línea Rosa Monster */
+  border-bottom: 4px solid #ff007f;
   box-shadow: 0 4px 15px rgba(255, 0, 127, 0.4);
 }
 
 .header-logo {
-  max-height: 150px; /* Ajusta según el tamaño de tu imagen */
+  max-height: 150px;
   width: auto;
-  filter: drop-shadow(0 0 10px #ff007f); /* Brillo rosa al PNG */
+  filter: drop-shadow(0 0 10px #ff007f);
 }
