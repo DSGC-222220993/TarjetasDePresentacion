@@ -1,4 +1,4 @@
-# MiAppNueva
+# Mi App Tarjetas de Presentacion
 
 Tarjetas de Presentación - Monster High es una galería interactiva de personajes con las siguientes características:
 
